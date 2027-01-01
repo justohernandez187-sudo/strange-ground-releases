@@ -1,9 +1,10 @@
 {
- "version": "0.41.0",
- "size": 41355995,
- "sha256": "e3fe1d66e5c99a9bac476f616e8ad08588194594894756916d4117673d7a6f31",
+ "version": "0.42.0",
+ "size": 41372146,
+ "sha256": "74147dccf88fc257f104989a49ff592bc90b61473fbba5ef1e91583bafb5cb61",
  "notes": [
-  "The Lodestone Reef is new: 150 floating islands in three layers, sinking islands as the way down, a storm that throws you back to your beacon",
-  "Worlds you already have get it when you load them. What you kept in the old Reef waits in crates where you come in"
+  "Lode Grips: hang on to rock in the Reef and climb under islands",
+  "Safe rooms in the Drift, and two that only look safe",
+  "Cracked and pole stones now show when they are gone"
  ]
 }
