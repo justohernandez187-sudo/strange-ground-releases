@@ -1,10 +1,8 @@
 {
- "version": "0.50.0",
- "size": 42482456,
- "sha256": "745d418179a6f543b1787a0521190b5d222a6dfd4b7191048f776481cda2b821",
+ "version": "0.50.1",
+ "size": 42482909,
+ "sha256": "c3b7d3b8facc792de8a92d20d3dfea8134d12db84f76abf3e13c8fdffc542edb",
  "notes": [
-  "Change any key: Esc, then Keys",
-  "Quick keys: point at an item in the pack and press Z, B, G or T",
-  "Freight Arm: smaller crates, about half the damage"
+  "Underground in the Breathing Flats: more creatures come, and they find their way to you"
  ]
 }
