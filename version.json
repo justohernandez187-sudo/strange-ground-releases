@@ -1,11 +1,11 @@
 {
- "version": "0.44.0",
- "size": 41610047,
- "sha256": "e3945260e1f4f2476e22a90aba740d4dc3ed200015989791aa3dbd86d6c71b16",
+ "version": "0.45.0",
+ "size": 41763040,
+ "sha256": "14b893cdeece5ddb43c1d84cf3a7aedac895beb9a37bf1687f50522251909308",
  "notes": [
-  "The Lockstone: a hall in the Storm where floor and ceiling swap while you fight three waves",
-  "The Halfstone: your hits throw enemies toward the active pole",
-  "Where islands meet: a sealed island in the Drift that touches for 90 seconds",
-  "Both are added to worlds you already have"
+  "The places of the Reef: three cargo pods with locks far apart. Turn one and you have 12 seconds to reach the next",
+  "The Still Eye: an island that never moves. It opens during an Ironfall, and inside is the Flip Band. Press R to fall up",
+  "The hung wreck, three storm runs against the clock, and five high perches with crates",
+  "Worlds you already have get all of it, where you have not built"
  ]
 }
