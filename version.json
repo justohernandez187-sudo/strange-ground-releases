@@ -1,12 +1,11 @@
 {
- "version": "0.43.0",
- "size": 41493747,
- "sha256": "5303d1dd69479e464c6e5a141acb9e1f8fabf69ac4886539dbc9b8c99a32bdb1",
+ "version": "0.44.0",
+ "size": 41610047,
+ "sha256": "e3945260e1f4f2476e22a90aba740d4dc3ed200015989791aa3dbd86d6c71b16",
  "notes": [
-  "The Runaway: a rocket that never stopped crosses the Drift. Jump on while the reef is blue.",
-  "Five fuel lines on a rolling hull, a bird made of ship parts, and a throttle that sticks.",
-  "Rook is inside, and gives each of you Rocket Boosters: hold Space in the air.",
-  "Rook improves them after each Reef and Echo boss, up to seven accessory slots.",
-  "Works in the worlds you already have."
+  "The Lockstone: a hall in the Storm where floor and ceiling swap while you fight three waves",
+  "The Halfstone: your hits throw enemies toward the active pole",
+  "Where islands meet: a sealed island in the Drift that touches for 90 seconds",
+  "Both are added to worlds you already have"
  ]
 }
