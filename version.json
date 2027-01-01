@@ -1,10 +1,11 @@
 {
- "version": "0.47.0",
- "size": 42244727,
- "sha256": "ae95bd2317cf753ed6a037aee3f0e892cb761fbfb2b7187da3441ffbe7aa17fb",
+ "version": "0.48.0",
+ "size": 42469555,
+ "sha256": "5605b7879c42b227460b2f1cab97053e722b2c5bc824aa39cd203eeab83acd8b",
  "notes": [
-  "Two new ores in the Reef: Driftglass in the Drift, Boltglass where lightning strikes",
-  "The Stormhide set turns lightning into stronger hits",
-  "Five new weapons"
+  "The Unmooring: some nights the islands of the Reef come loose. Carry the Storm Lamp from island to island until dawn",
+  "Four creatures, four finds and the Islebreaker, only on that night",
+  "Midnight: falling stars, and the Still Eye opens",
+  "Storm Vane: start one yourself"
  ]
 }
