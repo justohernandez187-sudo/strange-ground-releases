@@ -1,10 +1,10 @@
 {
- "version": "0.46.0",
- "size": 42169554,
- "sha256": "09a7b7a359a72d7fd5829baac52683f0a9cb572cc3c0fb24519454e155d65f6c",
+ "version": "0.47.0",
+ "size": 42244727,
+ "sha256": "ae95bd2317cf753ed6a037aee3f0e892cb761fbfb2b7187da3441ffbe7aa17fb",
  "notes": [
-  "Nine new creatures in the Reef, three for each layer",
-  "Two minibosses: the Scrapwing comes home, and the Conductor plays the storm",
-  "Eleven weapons, five accessories"
+  "Two new ores in the Reef: Driftglass in the Drift, Boltglass where lightning strikes",
+  "The Stormhide set turns lightning into stronger hits",
+  "Five new weapons"
  ]
 }
