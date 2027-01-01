@@ -1,11 +1,8 @@
 {
- "version": "0.48.0",
- "size": 42469555,
- "sha256": "5605b7879c42b227460b2f1cab97053e722b2c5bc824aa39cd203eeab83acd8b",
+ "version": "0.49.0",
+ "size": 42473326,
+ "sha256": "88fc33bde0a43630a26caac46f58e136306a627e13b0290280759870c0c88e2e",
  "notes": [
-  "The Unmooring: some nights the islands of the Reef come loose. Carry the Storm Lamp from island to island until dawn",
-  "Four creatures, four finds and the Islebreaker, only on that night",
-  "Midnight: falling stars, and the Still Eye opens",
-  "Storm Vane: start one yourself"
+  "Ship's Log (J): a second page, Regions, lists what each region requires and recommends, and checks what you have"
  ]
 }
