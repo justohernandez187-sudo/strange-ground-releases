@@ -1,11 +1,10 @@
 {
- "version": "0.45.0",
- "size": 41763040,
- "sha256": "14b893cdeece5ddb43c1d84cf3a7aedac895beb9a37bf1687f50522251909308",
+ "version": "0.46.0",
+ "size": 42169554,
+ "sha256": "09a7b7a359a72d7fd5829baac52683f0a9cb572cc3c0fb24519454e155d65f6c",
  "notes": [
-  "The places of the Reef: three cargo pods with locks far apart. Turn one and you have 12 seconds to reach the next",
-  "The Still Eye: an island that never moves. It opens during an Ironfall, and inside is the Flip Band. Press R to fall up",
-  "The hung wreck, three storm runs against the clock, and five high perches with crates",
-  "Worlds you already have get all of it, where you have not built"
+  "Nine new creatures in the Reef, three for each layer",
+  "Two minibosses: the Scrapwing comes home, and the Conductor plays the storm",
+  "Eleven weapons, five accessories"
  ]
 }
