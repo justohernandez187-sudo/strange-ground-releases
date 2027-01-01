@@ -1,10 +1,12 @@
 {
- "version": "0.42.0",
- "size": 41372146,
- "sha256": "74147dccf88fc257f104989a49ff592bc90b61473fbba5ef1e91583bafb5cb61",
+ "version": "0.43.0",
+ "size": 41493747,
+ "sha256": "5303d1dd69479e464c6e5a141acb9e1f8fabf69ac4886539dbc9b8c99a32bdb1",
  "notes": [
-  "Lode Grips: hang on to rock in the Reef and climb under islands",
-  "Safe rooms in the Drift, and two that only look safe",
-  "Cracked and pole stones now show when they are gone"
+  "The Runaway: a rocket that never stopped crosses the Drift. Jump on while the reef is blue.",
+  "Five fuel lines on a rolling hull, a bird made of ship parts, and a throttle that sticks.",
+  "Rook is inside, and gives each of you Rocket Boosters: hold Space in the air.",
+  "Rook improves them after each Reef and Echo boss, up to seven accessory slots.",
+  "Works in the worlds you already have."
  ]
 }
