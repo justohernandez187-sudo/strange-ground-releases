@@ -1,8 +1,10 @@
 {
- "version": "0.49.0",
- "size": 42473326,
- "sha256": "88fc33bde0a43630a26caac46f58e136306a627e13b0290280759870c0c88e2e",
+ "version": "0.50.0",
+ "size": 42482456,
+ "sha256": "745d418179a6f543b1787a0521190b5d222a6dfd4b7191048f776481cda2b821",
  "notes": [
-  "Ship's Log (J): a second page, Regions, lists what each region requires and recommends, and checks what you have"
+  "Change any key: Esc, then Keys",
+  "Quick keys: point at an item in the pack and press Z, B, G or T",
+  "Freight Arm: smaller crates, about half the damage"
  ]
 }
