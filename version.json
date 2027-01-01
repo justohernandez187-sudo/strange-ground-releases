@@ -1,8 +1,9 @@
 {
- "version": "0.40.1",
- "size": 41306203,
- "sha256": "d269240250246a80c47ab12a15295f110cea8fa2941b58c99ef64b60ee6755f4",
+ "version": "0.41.0",
+ "size": 41355995,
+ "sha256": "e3fe1d66e5c99a9bac476f616e8ad08588194594894756916d4117673d7a6f31",
  "notes": [
-  "The game updates itself: press Update in the main menu."
+  "The Lodestone Reef is new: 150 floating islands in three layers, sinking islands as the way down, a storm that throws you back to your beacon",
+  "Worlds you already have get it when you load them. What you kept in the old Reef waits in crates where you come in"
  ]
 }
