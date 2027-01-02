@@ -1,9 +1,10 @@
 {
- "version": "0.52.0",
- "size": 42524012,
- "sha256": "1d01b52e9ee9b1901509cc2bca9d303de063939387a146685b80874d67f476a3",
+ "version": "0.53.0",
+ "size": 42538117,
+ "sha256": "093200fc187d92da4d0f57de08200c16ffeb26e99e703843924541fa7cc6ba0a",
  "notes": [
-  "Nothing appears inside a closed room with a bed any more, and it is quieter around your base.",
-  "Beds face both ways. Torches lean from blocks and hang on back walls."
+  "Talking to the crew opens one simple window: goods, upgrades and your pack.",
+  "Every creature drops chits now, and everything the crew sells costs chits.",
+  "Each crew member has one special item that you get for things you crafted."
  ]
 }
