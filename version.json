@@ -1,8 +1,9 @@
 {
- "version": "0.50.1",
- "size": 42482909,
- "sha256": "c3b7d3b8facc792de8a92d20d3dfea8134d12db84f76abf3e13c8fdffc542edb",
+ "version": "0.51.0",
+ "size": 42514873,
+ "sha256": "8fc83efbcd2fc134cf1e838cc8909e517240dde0d6b407f056ad5309f02acfd8",
  "notes": [
-  "Underground in the Breathing Flats: more creatures come, and they find their way to you"
+  "Eight new attacks: Gloomwings skim the floor, Duskmoths blind you with dust, Hollow Suits hold you, Gnashers howl for help, Stalkers leap at your last sound, Chitters dive in threes.",
+  "New in the Echo Dark: the Tattler repeats your sounds, the Mutemaw lies in the floor and swallows them."
  ]
 }
