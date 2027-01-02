@@ -1,10 +1,8 @@
 {
- "version": "0.53.0",
- "size": 42538117,
- "sha256": "093200fc187d92da4d0f57de08200c16ffeb26e99e703843924541fa7cc6ba0a",
+ "version": "0.53.1",
+ "size": 42575177,
+ "sha256": "b796fafb22c75050714400a5022c8a6ff612f4611af731e31e4ea6834486f611",
  "notes": [
-  "Talking to the crew opens one simple window: goods, upgrades and your pack.",
-  "Every creature drops chits now, and everything the crew sells costs chits.",
-  "Each crew member has one special item that you get for things you crafted."
+  "Greystone Wall: 1 Greystone makes 4 at the Workbench."
  ]
 }
