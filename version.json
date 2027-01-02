@@ -1,9 +1,9 @@
 {
- "version": "0.51.0",
- "size": 42514873,
- "sha256": "8fc83efbcd2fc134cf1e838cc8909e517240dde0d6b407f056ad5309f02acfd8",
+ "version": "0.52.0",
+ "size": 42524012,
+ "sha256": "1d01b52e9ee9b1901509cc2bca9d303de063939387a146685b80874d67f476a3",
  "notes": [
-  "Eight new attacks: Gloomwings skim the floor, Duskmoths blind you with dust, Hollow Suits hold you, Gnashers howl for help, Stalkers leap at your last sound, Chitters dive in threes.",
-  "New in the Echo Dark: the Tattler repeats your sounds, the Mutemaw lies in the floor and swallows them."
+  "Nothing appears inside a closed room with a bed any more, and it is quieter around your base.",
+  "Beds face both ways. Torches lean from blocks and hang on back walls."
  ]
 }
